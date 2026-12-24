@@ -1,17 +1,21 @@
-# 4. Write a program which accepts one number and prints all even numbers till that
-# number.
-# Input: 10
-# Output: 2 4 6 8 10
+# 4. Write a program which accepts one number and prints binary equivalent.
 
-def displayEven(num):
-    for i in range(1, num+1):
-        if i % 2 == 0:
-            print(i)
+def binaryNumber(num):
+    binary = ""
+    if num == 0:
+        return 0
+    while num > 0:
+        remainder = num % 2
+        binary = str(remainder) + binary
+        num = num // 2
+
+    return binary
 
 
 def main():
     number = int(input("Enter a number: "))
-    displayEven(number)
+    ans = binaryNumber(number)
+    print("Binary version of",number,"is:",ans)
 
 if __name__ == "__main__":
     main()

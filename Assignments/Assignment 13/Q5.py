@@ -1,14 +1,25 @@
-# 5.Write a program which accepts one number and prints all 
-# odd numbers till that number.
+# # 5. Write a program which accepts marks and displays grade.
+# # Condition Example:
+# # • ≥ 75 → Distinction
+# # • ≥ 60 → First Class
+# # • ≥ 50 → Second Class
+# # • < 50 → Fail
 
-def displayOdd(num):
-    for i in range(1, num+1):
-        if i % 2 != 0:
-            print(i)
+
+def displayGrades(marks):
+     if marks >= 75:
+         print("Distinction.")
+     elif marks >= 60:
+         print("First class.")
+     elif marks >= 50:
+         print("Second class.")
+     else:
+         print("Fail.")
 
 def main():
-    number = int(input("Enter a number: "))
-    displayOdd(number)
+    marks = int(input("Enter marks: "))
+    displayGrades(marks)
+
 
 if __name__ == "__main__":
     main()
